@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>简历工坊 · 暨安战队投递</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="errorbar" class="errorbar" hidden></div>
+
+<header class="toolbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="20" height="20">
+        <path d="M12 2.2l7.8 2.9v5.7c0 4.8-3.3 8.8-7.8 10.4-4.5-1.6-7.8-5.6-7.8-10.4V5.1L12 2.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M8.6 12.1l2.3 2.3 4.5-4.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <strong>简历工坊</strong>
+      <small>暨安战队投递版 · 左边改，右边即时看</small>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn" id="btn-sample" type="button">填入示例</button>
+    <button class="btn" id="btn-clear" type="button">清空</button>
+    <button class="btn" id="btn-import" type="button">导入备份</button>
+    <button class="btn" id="btn-export" type="button">备份 JSON</button>
+    <label class="inline-select">密度
+      <select id="sel-density">
+        <option value="compact">紧凑</option>
+        <option value="normal" selected>标准</option>
+        <option value="loose">宽松</option>
+      </select>
+    </label>
+    <label class="inline-select">配色
+      <select id="sel-theme">
+        <option value="fresh" selected>清透</option>
+        <option value="teal">墨绿</option>
+        <option value="navy">深蓝</option>
+      </select>
+    </label>
+    <button class="btn primary" id="btn-pdf" type="button">导出 PDF</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="editor-panel">
+    <div class="editor-scroll" id="editor"></div>
+  </aside>
+
+  <section class="preview-panel">
+    <div class="preview-bar">
+      <span class="badge" id="page-badge">1 页</span>
+      <span class="done-note" id="save-state">已自动保存</span>
+      <span class="preview-tip">「目标」选「另存为 PDF」——别选 Microsoft Print to PDF（文字会变乱码）；纸张 A4、边距「无」、勾选「背景图形」</span>
+    </div>
+    <div class="paper-holder" id="holder">
+      <div class="paper-scaler" id="scaler">
+        <article class="resume" id="resume"></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<input type="file" id="file-import" accept="application/json,.json" hidden />
+<script src="app.js"></script>
+</body>
+</html>

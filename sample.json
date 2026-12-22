@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "version": 2,
+    "updatedAt": "",
+    "theme": "fresh",
+    "density": "normal",
+    "sample": true
+  },
+  "basics": {
+    "name": "李知远",
+    "headline": "Web 安全方向 · CTF 解题手 · 独立完成 30+ 靶机与内网渗透",
+    "keywords": "Web 安全, 内网渗透, Python, Burp Suite, 30+ 靶机, BUUCTF 200+ 题",
+    "tracks": [
+      "CTF 竞赛",
+      "Pwn",
+      "Web",
+      "SRC"
+    ],
+    "phone": "138-0000-0000",
+    "email": "li.zhiyuan@example.com",
+    "wechat": "lzy_sec",
+    "github": "github.com/li-zhiyuan",
+    "blog": "blog.example.com",
+    "csdn": "blog.csdn.net/li_zhiyuan",
+    "bilibili": "space.bilibili.com/12345678",
+    "practice": "BUUCTF（200+ 题）, 攻防世界, CTFtime",
+    "city": "广东 · 广州",
+    "school": "暨南大学",
+    "major": "网络空间安全",
+    "degree": "本科",
+    "grade": "大二（2023 级）",
+    "photo": ""
+  },
+  "education": [
+    {
+      "school": "暨南大学",
+      "degree": "本科",
+      "major": "网络空间安全",
+      "period": "2023.09 – 2027.06",
+      "detail": "主修课程：密码学、操作系统、计算机网络、Web 安全、逆向工程、数据结构\n网络安全实验室成员，参与每周技术分享与靶场训练"
+    }
+  ],
+  "practice": [
+    {
+      "title": "暨南大学 CTF 新生赛（团队赛）",
+      "track": "CTF 竞赛",
+      "role": "Web 方向解题手",
+      "period": "2024.10",
+      "points": "负责 Web 方向 6 道题的漏洞分析与利用，赛后整理 3 篇题解\n与队友协作完成 Misc 流量分析题，团队总分第 2 名（共 72 支队伍）\n考点笔记被战队用于新生培训，累计 40+ 人次"
+    },
+    {
+      "title": "个人靶场渗透练习（红日 / VulnHub）",
+      "track": "攻防渗透",
+      "role": "独立完成",
+      "period": "2024.03 – 至今",
+      "points": "完成 30+ 台靶机，覆盖 SQL 注入、文件上传、RCE、Linux 提权\n独立完成一次内网横向移动与代理搭建，输出渗透报告 2 份"
+    },
+    {
+      "title": "校园网资产测绘小工具（个人项目）",
+      "track": "漏洞挖掘",
+      "role": "独立开发",
+      "period": "2026.04",
+      "points": "Python + 异步扫描实现子域枚举与指纹识别，单次 3 分钟内完成\n在授权范围内做被动测绘，协助整改 2 处弱口令、1 处越权"
+    }
+  ],
+  "skills": [
+    {
+      "label": "编程语言",
+      "content": "Python（熟练，能写漏洞 POC 与自动化脚本）、C/C++（能读能调试）、JavaScript"
+    },
+    {
+      "label": "安全工具",
+      "content": "Burp Suite、sqlmap、nmap、Wireshark、Ghidra、IDA Free；熟悉 Linux 提权手法"
+    },
+    {
+      "label": "刷题平台",
+      "content": "BUUCTF 完成 200+ 题；攻防世界 Web 进阶区通关"
+    },
+    {
+      "label": "英语 / 文档",
+      "content": "CET-6；能读英文漏洞报告与 RFC 文档，习惯写复现笔记"
+    }
+  ],
+  "awards": [
+    {
+      "name": "暨南大学 CTF 新生赛 · 团队赛二等奖",
+      "level": "校级",
+      "date": "2024.10"
+    },
+    {
+      "name": "全国大学生信息安全竞赛 · 选拔赛参赛",
+      "level": "国家级",
+      "date": "2026.05"
+    },
+    {
+      "name": "学院科技创新奖学金",
+      "level": "院级",
+      "date": "2024.12"
+    }
+  ],
+  "evaluation": "热爱网络安全，习惯把「复现别人的题解」推进到「自己找到漏洞点」：卡住时先查文档与源码，再向队友求证。目前主攻 Web 与内网方向，正在补逆向和密码学基础，每周固定投入 10 小时做靶场与比赛。\n希望加入暨安战队，在真实攻防场景里打磨实战能力；也愿意承担队内文档整理、靶场环境维护这类基础工作，把训练资源沉淀下来。"
+}
